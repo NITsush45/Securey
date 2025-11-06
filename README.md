@@ -1,8 +1,4 @@
-<p align="center">
-   <img alt="GraphSpecter" src="img/graphspecter.png" width="200" height="200"/>
-   <p align="center">
-   </p>
- </p>
+## Securey
 
 ## Features
 
@@ -17,9 +13,6 @@
 ├── config.yml
 ├── go.mod
 ├── go.sum
-├── img
-│   └── graphspecter.png
-├── LICENSE
 ├── main.go
 ├── pkg
 │   ├── cli
@@ -123,8 +116,3 @@ Example:
 export AUTH_TOKEN="your-token-here"
 ```
 
-## Security Notes
-
-- GraphQL introspection is a feature that allows clients to query a GraphQL server for information about its schema.
-- While useful for development, introspection should typically be disabled in production environments as it may expose sensitive information about your API structure.
-- The injections tests in `./ops` are run against https://github.com/dolevf/Damn-Vulnerable-GraphQL-Application, adding also #hackthebox attacks samples from https://academy.hackthebox.com/course/preview/attacking-graphql 
